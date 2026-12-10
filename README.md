@@ -1,26 +1,39 @@
-# Nightjar Remake: Resident Evil 4 (2023) native port for Android
+# Nightjar Remake: Resident Evil 4 Remake native port for Android
 
-**Nightjar Remake** is an experimental open source project to run the 2023 *Resident Evil 4* remake natively on Android, starting from the game's official iOS release. It belongs to the [Nightjar](https://github.com/st4rwhx/Resident-Evil-4-Native-Port) family of native Resident Evil 4 ports.
+**Nightjar Remake** is an open source project to run **Resident Evil 4 Remake** (RE4R, 2023) natively on **Android**, starting from the game's official iOS release. It is part of the [Nightjar](https://github.com/st4rwhx/Resident-Evil-4-Native-Port) family of native Resident Evil 4 ports.
 
-**Nothing is playable yet.** The project is at the research stage: there is no build to download.
+> **Status: early research. Nothing is playable yet and there is no build to download.**
+> You will need your own legally purchased copy of the game. No game code, data or assets are distributed here, and none will be.
 
-You will need your own legally purchased copy of the game. No game code, data or assets are distributed here, and none will be.
+## How it works
+
+The iOS release of Resident Evil 4 Remake is already compiled for 64-bit ARM (arm64), the same processor family as modern Android phones. So there is **no CPU emulation**: Nightjar Remake loads the original executable and provides its own implementation of the Apple system libraries the game calls.
+
+- **Loader**: runs the iOS executable (Mach-O, arm64) inside an Android app.
+- **System libraries**: UIKit, audio, touch and controllers, on-demand resources.
+- **Graphics**: Metal translated to Vulkan.
 
 ## Status
 
 | Step | State |
 |---|---|
-| Inventory of the iOS build (version 1.0.5, arm64) | Started |
+| Inventory of the iOS build (version 1.0.5, arm64) | In progress |
 | Loader for the iOS executable on Android | Not started |
-| Apple frameworks used by the game (UIKit, audio, controllers, on-demand resources) | Not started |
+| Apple system libraries | Not started |
 | Graphics: Metal to Vulkan | Not started |
 | Playable build | No |
 
-## How it will work
+## Requirements (expected)
 
-The iOS release is already compiled for 64-bit ARM, the same processor family as modern Android phones. So the game's code does not need to be recompiled: Nightjar Remake will load the original executable and provide its own implementation of the Apple system libraries it calls, with Metal graphics translated to Vulkan.
+A recent high-end Android phone with Vulkan. On iOS, the game itself requires an iPhone 15 Pro class device or newer.
 
-Expect a recent high-end Android phone to be required: on iOS, the game itself needs an iPhone 15 Pro class device or newer.
+## FAQ
+
+**Is it an emulator?** No. The game's code already runs on ARM; only the Apple system layer is replaced.
+
+**Can I download the game here?** No, and you never will. Bring your own copy.
+
+**What about the GameCube version?** See [Nightjar](https://github.com/st4rwhx/Resident-Evil-4-Native-Port), the native port of Resident Evil 4 (GameCube).
 
 ## Credits
 
