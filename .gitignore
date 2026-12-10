@@ -1,0 +1,8 @@
+# Never commit game files: the app binary, .ipa, .pak archives and analysis databases stay on your machine.
+*.ipa
+*.pak
+*.macho
+*.gpr
+*.rep/
+binaire/
+ghidra/
