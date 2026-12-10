@@ -1,9 +1,9 @@
-title: "Nightjar Remake: Resident Evil 4 Remake native port for Android"
-description: "An experimental open source project to run the Resident Evil 4 remake natively on Android from the official iOS release. Research stage, nothing playable yet. Bring your own copy."
+title: "Nightjar Remake: Resident Evil 4 Remake native port for Android and iOS"
+description: "An experimental open source project to run the Resident Evil 4 remake natively on Android and on unsupported iPhones, from the official iOS release. Research stage, nothing playable yet. Bring your own copy."
 theme: jekyll-theme-minimal
 lang: en
 url: "https://st4rwhx.github.io"
-baseurl: "/Resident-Evil-4-Remake-Android-Port"
+baseurl: "/Resident-Evil-4-Remake-Android-iOS-Port"
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
