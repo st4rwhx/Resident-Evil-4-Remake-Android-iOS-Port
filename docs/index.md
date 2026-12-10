@@ -1,13 +1,13 @@
 ---
-title: "Resident Evil 4 remake native port for Android: Nightjar Remake"
+title: "Resident Evil 4 Remake native port for Android: Nightjar Remake"
 description: "Nightjar Remake is an experimental open source project to run the 2023 Resident Evil 4 remake natively on Android, from the official iOS release. Research stage. You bring your own copy."
 ---
 
-# Resident Evil 4 (2023) native port for Android: Nightjar Remake
+# Resident Evil 4 Remake native port for Android: Nightjar Remake
 
 **Nightjar Remake** is an experimental open source project to run the 2023 *Resident Evil 4* remake natively on Android, starting from the game's official iOS release. It is part of the [Nightjar](https://st4rwhx.github.io/Resident-Evil-4-Native-Port/) family of native Resident Evil 4 ports.
 
-[Source code](https://github.com/st4rwhx/Nightjar-Remake) · [Nightjar (GameCube version)](https://github.com/st4rwhx/Resident-Evil-4-Native-Port) · [Discord](https://discord.gg/AXAzExECSv)
+[Source code](https://github.com/st4rwhx/Resident-Evil-4-Remake-Android-Port) · [Nightjar (GameCube version)](https://github.com/st4rwhx/Resident-Evil-4-Native-Port) · [Discord](https://discord.gg/AXAzExECSv)
 
 ## Status
 
