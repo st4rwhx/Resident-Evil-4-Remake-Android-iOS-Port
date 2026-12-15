@@ -1,5 +1,5 @@
 ---
-title: "Resident Evil 4 Remake native port for Android and iOS: Nightjar Remake"
+title: "Resident Evil 4 Remake native port for Android and iOS"
 description: "Nightjar Remake is an experimental open source project to run the 2023 Resident Evil 4 remake natively on Android and on unsupported iPhones, from the official iOS release. Research stage. You bring your own copy."
 ---
 
